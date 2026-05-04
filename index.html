@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h1>Calculator</h1>
+        
+        <div class="field">
+            <label>Operation</label>
+            <select id="operation">
+                <option value="sum"> Sum</option>
+                <option value="subtract"> Substract</option>
+                <option value="multiply"> Multiply</option>
+                <option value="divide">Divide</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>Number 1</label>
+            <input type="number" id="number1" value="">
+        </div>
+
+        <div class="field">
+            <label>Number 2</label>
+            <input type="number" id="number2" value="">
+        </div>
+        
+        <button onclick="calculate()">Calculate</button>
+        
+        <div class="result" id="result">
+            <div class="text" id="resultText">Waiting for operation...</div>
+            <div class="number" id="resultValue">-</div>
+        </div>
+    </div>    
+        
+    <script src="js/logic.js"></script>
+</body>
+</html>
